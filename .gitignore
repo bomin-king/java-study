@@ -1,0 +1,42 @@
+# Compiled class files
+*.class
+
+# Build output
+out/
+bin/
+build/
+target/
+
+# Package files
+*.jar
+*.war
+*.ear
+*.nar
+
+# Logs
+*.log
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# Gradle / Maven
+.gradle/
+.mvn/wrapper/maven-wrapper.jar
+
+# macOS
+.DS_Store
