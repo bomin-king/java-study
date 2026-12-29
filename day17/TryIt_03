@@ -1,0 +1,2 @@
+printAll 의 매개변수 타입을 WeatherSource 가 아니라 FixedWeatherSource 로 적었다면 무엇이 달라질까요?
+-> 컴파일 오류가 난다.

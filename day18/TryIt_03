@@ -1,0 +1,4 @@
+생각해 보기: "밤에는 알림을 보내지 않는" 기능을 넣고 싶습니다.
+QuietConsoleNotifier, QuietFileNotifier … 처럼 종류마다 자식 클래스를 하나씩 더 만드는 방법(상속)과,
+다른 Notifier 하나를 필드로 가지고 낮에만 그것의 send 를 불러 주는 QuietNotifier 하나를 만드는 방법(조합) 중 어느 쪽이 나을까요?
+-> 다른 Motifier 하나를 필드로 가지고 가는 방법.
